@@ -158,8 +158,11 @@ DISCORD_WEBHOOK_URL=your_webhook_url
 
 # MQTT Configuration (Optional)
 MQTT_BROKER=your_mqtt_broker
-MQTT_PORT=1883
+MQTT_PORT=8883              # 8883 = TLS, 1883 = plain
 MQTT_TOPIC=your_topic
+MQTT_TLS=1                  # 1 = TLS with system CAs (default), 0 = plain
+MQTT_USERNAME=your_user     # optional; leave empty for an anonymous broker
+MQTT_PASSWORD=your_password
 IGNITION_TIMEOUT=300
 
 # Gotify Android Integration (Optional)
