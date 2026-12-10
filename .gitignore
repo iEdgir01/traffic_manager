@@ -18,3 +18,14 @@ env/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Governance: agent-local scaffolding + secrets (claude-global/CLAUDE.md)
+.worktrees/
+AGENTS.md
+ai-context/
+CLAUDE.md
+.claude/
+.superpowers/
+.env.*
+graphify-out/
+.graphify/
